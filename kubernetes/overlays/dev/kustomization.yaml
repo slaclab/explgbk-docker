@@ -26,7 +26,7 @@ patches:
 images:
 - name: slaclab/explgbk-docker
   newName: ghcr.io/slaclab/explgbk-docker
-  newTag: '20261110-1826'
+  newTag: '20261219-0047'
 # Same auth image as prod (built outside this repo).
 - name: slaclab/explgbk-auth
   newTag: '20260901.3'
