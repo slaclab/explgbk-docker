@@ -21,7 +21,7 @@ patches:
 - path: collab-listener-delete.yaml
 
 # Secrets come from Vault through External Secrets Operator (externalsecrets.yaml),
-# with fixed names: auth-secrets, explgbk-writer.
+# with fixed names: auth-secrets, explgbk-writer, explgbk-session.
 
 images:
 - name: slaclab/explgbk-docker

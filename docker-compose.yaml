@@ -117,6 +117,8 @@ services:
       - ROLES_DATABASE_USER=reader
       - ROLES_DATABASE_PASSWORD=somepassword
       - KAFKA_BOOTSTRAP_SERVER=kafka:9092
+      # local only; start.py needs at least 32 characters
+      - FLASK_SECRET_KEY=local-docker-compose-only-not-a-real-secret-key
     ###
     # uncomment volumes for development
     ###
