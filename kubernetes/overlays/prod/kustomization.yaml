@@ -20,7 +20,9 @@ resources:
 patchesStrategicMerge:
 - auth-patches.yaml
 - logbook-patches.yaml
-- collab-listener-patches.yaml
+# collab-listener runs the base Deployment as-is in prod (cp-kafka, PVC
+# cryoem-logbook--exp). The never-applied move to Strimzi Kafka and the DDN PVC
+# was collab-listener-patches.yaml; see git history (fac990c, 918555a).
 
 # Secrets come from Vault through External Secrets Operator (externalsecrets.yaml),
 # with fixed names: auth-secrets, collab-listener, explgbk-writer, explgbk-session.
