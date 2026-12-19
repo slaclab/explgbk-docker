@@ -23,14 +23,16 @@ patchesStrategicMerge:
 - collab-listener-patches.yaml
 
 # Secrets come from Vault through External Secrets Operator (externalsecrets.yaml),
-# with fixed names: auth-secrets, collab-listener, explgbk-writer.
+# with fixed names: auth-secrets, collab-listener, explgbk-writer, explgbk-session.
 
 # mongodump-script (for the CronJob in mongodump-cronjob.yaml) is not on live prod; see that file.
 
-# Tags match what is running in prod (sdf-k8s01, vcluster cryoem, ns cryoem-logbook) as of 2026-11-06.
+# explgbk-docker: CI build of this repo (ghcr), which reads the session key from
+# FLASK_SECRET_KEY. The other tags match prod as of 2026-11-06.
 images:
 - name: slaclab/explgbk-docker
-  newTag: '20240112.0.0'
+  newName: ghcr.io/slaclab/explgbk-docker
+  newTag: '20261219-0047'
 - name: slaclab/explgbk-auth
   newTag: '20260901.3'
 - name: slaclab/explgbk-collab-listener

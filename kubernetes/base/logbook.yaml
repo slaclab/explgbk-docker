@@ -87,6 +87,12 @@ spec:
               secretKeyRef:
                 name: explgbk-writer
                 key: password
+          # Signs the Flask session cookie.
+          - name: FLASK_SECRET_KEY
+            valueFrom:
+              secretKeyRef:
+                name: explgbk-session
+                key: secret_key
           - name: ROLES_DATABASE_HOST
             value: mongodb
           - name: ROLES_DATABASE_USER
